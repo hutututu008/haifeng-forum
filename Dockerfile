@@ -2,6 +2,7 @@ FROM node:22-alpine
 
 WORKDIR /app
 COPY server.js ./
+COPY lib ./lib
 
 # Hostless injects PORT at runtime; default to 3000.
 ENV PORT=3000
