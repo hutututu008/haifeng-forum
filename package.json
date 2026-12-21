@@ -1,6 +1,6 @@
 {
   "name": "haifeng-forum",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "description": "Lightweight forum with zero dependencies, Node built-in sqlite",
   "main": "server.js",
